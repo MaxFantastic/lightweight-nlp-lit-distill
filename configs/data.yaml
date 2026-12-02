@@ -1,0 +1,31 @@
+corpus:
+  name: ai_lit_300
+  language: en
+  domain: artificial_intelligence
+  target_papers: 300
+  sources:
+    - acl_anthology
+    - semantic_scholar
+    - google_scholar_bibtex
+
+split:
+  strategy: paper_level
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  k_folds: 5
+  seeds: [42, 102, 202]
+
+preprocessing:
+  max_sentences_per_chunk: 8
+  overlap_sentences: 1
+  max_chunk_tokens: 384
+  min_sentence_chars: 20
+
+rhetorical_labels:
+  - Background
+  - Objective
+  - Method
+  - Result
+  - Limitation
+  - Other

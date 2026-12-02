@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lightweight-nlp-lit-distill"
+version = "0.1.0"
+description = "Lightweight NLP deep learning research framework for AI academic literature retrieval and extractive distillation"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = { text = "MIT" }
+authors = [
+  { name = "MaxFantastic" }
+]
+dependencies = [
+  "pyyaml>=6.0.1",
+  "requests>=2.32.0",
+  "tqdm>=4.66.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

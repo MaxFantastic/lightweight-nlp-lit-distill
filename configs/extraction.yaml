@@ -1,0 +1,43 @@
+models:
+  teachers:
+    - allenai/scibert_scivocab_uncased
+    - microsoft/deberta-v3-base
+  students:
+    - microsoft/deberta-v3-small
+    - microsoft/deberta-v3-xsmall
+  active_student: microsoft/deberta-v3-small
+  num_labels: 6
+  max_length: 256
+
+training:
+  epochs: 5
+  batch_size: 16
+  learning_rate: 3.0e-5
+  weight_decay: 0.01
+  fp16: true
+  seeds: [42, 102, 202]
+
+lora:
+  enabled: true
+  r: 8
+  lora_alpha: 16
+  lora_dropout: 0.1
+  target_modules:
+    - query_proj
+    - value_proj
+
+distillation:
+  enabled: true
+  teacher_model: microsoft/deberta-v3-base
+  temperature: 2.0
+  alpha_kd: 0.5
+
+mmr:
+  lambda_mult: 0.7
+  compression_ratio: 0.15
+  min_sentences: 3
+  max_sentences: 12
+
+quantization:
+  onnx_opset: 17
+  dynamic_int8: true
