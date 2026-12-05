@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Lightweight NLP Literature Distillation Banner">
+  <defs>
+    <linearGradient id="bg-nlp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1222"/>
+      <stop offset="55%" stop-color="#131F38"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glow-indigo" cx="76%" cy="42%" r="46%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-sky" cx="25%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-nlp" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#334155" opacity="0.6"/>
+    </pattern>
+    <linearGradient id="pareto-line" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="360" rx="20" fill="url(#bg-nlp)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#dots-nlp)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#glow-indigo)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#glow-sky)"/>
+  <rect x="1.5" y="1.5" width="1277" height="357" rx="19" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Left Title Block -->
+  <g transform="translate(68, 62)">
+    <rect x="0" y="0" width="330" height="28" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <text x="16" y="19" fill="#7DD3FC" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.6">ACCURACY–EFFICIENCY PARETO RESEARCH</text>
+
+    <text x="0" y="84" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6">Lightweight NLP</text>
+    <text x="0" y="132" fill="#E2E8F0" font-family="'Segoe UI', system-ui, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.4">Literature Distillation</text>
+
+    <text x="2" y="172" fill="#94A3B8" font-family="'Segoe UI', 'Microsoft YaHei UI', sans-serif" font-size="18">面向 300 篇 AI 学术文献的轻量化检索与零幻觉抽取式提纯框架</text>
+
+    <!-- Metric Badges -->
+    <g transform="translate(0, 198)">
+      <rect x="0" y="0" width="150" height="32" rx="8" fill="#172554" stroke="#3B82F6" stroke-opacity="0.45"/>
+      <text x="75" y="21" text-anchor="middle" fill="#BFDBFE" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600">BM25 + FAISS RRF</text>
+
+      <rect x="162" y="0" width="150" height="32" rx="8" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.45"/>
+      <text x="237" y="21" text-anchor="middle" fill="#C7D2FE" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600">LoRA / KD / INT8</text>
+
+      <rect x="324" y="0" width="174" height="32" rx="8" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45"/>
+      <text x="411" y="21" text-anchor="middle" fill="#A7F3D0" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600">Zero-Hallucination</text>
+    </g>
+  </g>
+
+  <!-- Right Scientific Chart + Pipeline -->
+  <g transform="translate(756, 46)">
+    <rect x="0" y="0" width="460" height="268" rx="16" fill="#0F172A" fill-opacity="0.92" stroke="#283548" stroke-width="1.5"/>
+
+    <!-- Pareto Frontier Mini Plot -->
+    <text x="24" y="30" fill="#94A3B8" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1">PARETO FRONTIER (QUALITY vs. LATENCY)</text>
+    <line x1="32" y1="138" x2="212" y2="138" stroke="#334155" stroke-width="1.5"/>
+    <line x1="32" y1="48" x2="32" y2="138" stroke="#334155" stroke-width="1.5"/>
+    <path d="M 46 124 Q 80 68, 198 56" fill="none" stroke="url(#pareto-line)" stroke-width="3" stroke-linecap="round"/>
+    <!-- Student sweet spot -->
+    <circle cx="88" cy="84" r="7" fill="#38BDF8" stroke="#0F172A" stroke-width="2"/>
+    <text x="98" y="96" fill="#7DD3FC" font-family="'JetBrains Mono', Consolas, monospace" font-size="11">Student 22M–44M</text>
+    <!-- Teacher upper bound -->
+    <circle cx="192" cy="57" r="5" fill="#A855F7"/>
+    <text x="122" y="54" fill="#D8B4FE" font-family="'JetBrains Mono', Consolas, monospace" font-size="10">Teacher 110M–278M</text>
+
+    <!-- 3-Stage Pipeline Box on Right -->
+    <g transform="translate(238, 44)">
+      <rect x="0" y="0" width="198" height="44" rx="9" fill="#172554" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <text x="14" y="19" fill="#7DD3FC" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700">STAGE 1 · COARSE</text>
+      <text x="14" y="35" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="12">BM25 + Bi-Encoder RRF</text>
+
+      <rect x="0" y="58" width="198" height="44" rx="9" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.5"/>
+      <text x="14" y="77" fill="#A5B4FC" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700">STAGE 2 · RERANK</text>
+      <text x="14" y="93" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="12">MiniLM Cross-Encoder</text>
+
+      <rect x="0" y="116" width="198" height="44" rx="9" fill="#064E3B" stroke="#34D399" stroke-opacity="0.5"/>
+      <text x="14" y="135" fill="#6EE7B7" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700">STAGE 3 · DISTILL</text>
+      <text x="14" y="151" fill="#E2E8F0" font-family="'Segoe UI', sans-serif" font-size="12">Rhetorical Role + MMR</text>
+    </g>
+
+    <!-- Footer Summary Bar inside Card -->
+    <line x1="24" y1="222" x2="436" y2="222" stroke="#1E293B" stroke-width="1"/>
+    <text x="24" y="246" fill="#64748B" font-family="'JetBrains Mono', Consolas, monospace" font-size="11">ACL Anthology · Semantic Scholar · BibTeX · Python 3.11 / 3.12</text>
+  </g>
+</svg>
